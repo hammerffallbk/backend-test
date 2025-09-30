@@ -1,0 +1,20 @@
+{
+  "name": "node-express-api",
+  "version": "1.0.0",
+  "description": "A basic API setup using Express",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "joi": "^18.0.1"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "supertest": "^7.1.4"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
